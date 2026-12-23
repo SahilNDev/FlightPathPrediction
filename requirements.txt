@@ -49,7 +49,7 @@ patsy==0.5.3
 Pillow==9.4.0
 plotly==5.13.1
 protobuf==3.19.6
-pyarrow==11.0.0
+pyarrow==14.0.1
 pyasn1==0.4.8
 pyasn1-modules==0.2.8
 pydeck==0.8.0
